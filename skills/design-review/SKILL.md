@@ -4,7 +4,8 @@ description: "Reviews one design document for completeness, internal consistency
 argument-hint: "[path-to-design-doc] [--review full|lean|solo]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 Resolved above — use as-is; `--review` overrides `review_mode`. `--depth` is
 the pre-1.1 name for the same flag: treat `--depth <mode>` exactly as

@@ -4,7 +4,8 @@ description: "Names the one next step: make a game, change it after play, grow i
 argument-hint: "[optional: what you just finished, e.g. 'finished design-review' or 'stuck on ADRs']"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 # Next Step — What Do I Do Next?
 

@@ -4,7 +4,8 @@ description: "Orchestrate the UI team through the UX pipeline — authoring, vis
 argument-hint: "[UI feature description] [--review full|lean|solo]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 # Team UI
 
 If no argument is provided, output usage guidance and exit without spawning any agents or reading any design files:

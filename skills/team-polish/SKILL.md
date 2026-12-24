@@ -4,7 +4,8 @@ description: "Orchestrate the polish team — performance-analyst, technical-art
 argument-hint: "[feature or area to polish] [--review full|lean|solo]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 # Team Polish
 
 If no argument is provided, output usage guidance and exit without spawning any agents:

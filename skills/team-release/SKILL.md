@@ -4,7 +4,8 @@ description: "Orchestrate the release team — release-manager, qa-lead, devops-
 argument-hint: "[version number or 'next'] [--review full|lean|solo]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 # Team Release
 
 **Argument check:** If no version number is provided:

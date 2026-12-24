@@ -5,7 +5,8 @@ argument-hint: "[key | key=value | --local key=value]"
 user-invocable: true
 disable-model-invocation: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 # /settings — old name of /project-settings
 

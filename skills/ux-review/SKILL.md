@@ -4,7 +4,8 @@ description: "Validate a UX spec, HUD design or pattern library — accessibilit
 argument-hint: "[file-path or 'all' or 'hud' or 'patterns']"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 Resolved above — use as-is. No block → defaults in
 `.claude/docs/config-resolution.md`.

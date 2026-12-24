@@ -4,7 +4,8 @@ description: "Scope creep check — current scope versus the original plan. Flag
 argument-hint: "[feature-name or sprint-N]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 # Scope Check
 

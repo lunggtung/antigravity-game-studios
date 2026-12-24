@@ -4,7 +4,8 @@ description: "Guides a first-time user through onboarding and picks the right wo
 argument-hint: "[no arguments]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 # Guided Onboarding
 

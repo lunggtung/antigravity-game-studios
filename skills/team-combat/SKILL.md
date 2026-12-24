@@ -4,7 +4,8 @@ description: "Orchestrate the combat team — game-designer, gameplay-programmer
 argument-hint: "[combat feature description] [--review full|lean|solo]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 # Team Combat
 
 **Argument check:** If no combat feature description is provided, output:

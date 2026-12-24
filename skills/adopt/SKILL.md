@@ -4,7 +4,8 @@ description: "Brownfield audit — do existing artifacts actually work? Numbered
 argument-hint: "[focus: full | gdds | adrs | stories | infra]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 Resolved above — use as-is. `/adopt` also inspects `project.yaml` and the legacy
 config files directly when reporting and writing migration state; that raw

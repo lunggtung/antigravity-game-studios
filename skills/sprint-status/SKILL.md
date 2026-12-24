@@ -4,7 +4,8 @@ description: "Fast, concise sprint snapshot — burndown and emerging risks for 
 argument-hint: "[sprint-number or blank for current]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 # Sprint Status
 

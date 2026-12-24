@@ -4,7 +4,8 @@ description: "Find flaky tests from CI logs — aggregates pass rates, spots int
 argument-hint: "[ci-log-path | scan | registry]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 **Automation mode**: Resolve `modes.automation` (`project.local.yaml` →
 `project.yaml` → default `collaborative`). Every `AskUserQuestion` call and

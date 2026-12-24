@@ -4,7 +4,8 @@ description: "Orchestrate the live-ops team — live-ops-designer, economy-desig
 argument-hint: "[season name or event description] [--review full|lean|solo]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 # Team Live Ops
 
 **Argument check:** If no season name or event description is provided, output:

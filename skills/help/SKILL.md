@@ -5,7 +5,8 @@ argument-hint: "[optional: what you just finished, e.g. 'finished design-review'
 user-invocable: true
 disable-model-invocation: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 # /help — old name of /next-step
 

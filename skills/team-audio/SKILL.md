@@ -4,7 +4,8 @@ description: "Orchestrate the audio team — audio-director, sound-designer, tec
 argument-hint: "[feature or area to design audio for] [--review full|lean|solo]"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 # Team Audio
 

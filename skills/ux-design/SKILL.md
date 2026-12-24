@@ -4,7 +4,8 @@ description: "Section-by-section UX spec authoring for a screen, flow or HUD. Re
 argument-hint: "[screen/flow name] or 'hud' or 'patterns' or 'accessibility'"
 user-invocable: true
 allowed-tools: view_file, find_by_name, grep_search, write_to_file, replace_file_content, run_command, invoke_subagent, ask_question
-model: inherit---
+model: inherit
+---
 
 Resolved above — use as-is. No block → defaults in
 `.claude/docs/config-resolution.md`.
